@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniPick – Sinh Viên Mua Gì? | Gợi ý đồ dùng giá tốt cho sinh viên</title>
+  <meta name="description" content="UniPick tuyển chọn đồ dùng giá tốt, dùng bền cho sinh viên ở trọ. Xem hình ảnh, đánh giá, lưu ý chi tiết rồi bấm sang sàn TMĐT (Shopee) để mua ngay." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="UniPick – Sinh Viên Mua Gì?" />
+  <meta property="og:description" content="Đáng từng đồng – Bền từng món. Tổng hợp sản phẩm sinh viên nên mua từ TikTok & Facebook." />
+  <meta property="og:image" content="assets/brand/banner-1.jpg" />
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "UniPick",
+    "alternateName": "UniPick – Sinh Viên Mua Gì?",
+    "url": "https://haidpm235414.github.io/Web-UniPick/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://haidpm235414.github.io/Web-UniPick/index.html?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="container">
+    <section id="hero-section" class="hero-section"></section>
+    <div id="cat-chips-row" class="cat-chips-row" aria-label="Quick categories"></div>
+
+    <div id="catalog" class="catalog-layout">
+      <aside id="sidebar-panel" class="sidebar" aria-label="Sidebar filters and top picks"></aside>
+
+      <section class="listing-panel" aria-live="polite">
+        <div class="listing-bar">
+          <div class="listing-bar-top">
+            <div class="listing-title-wrap">
+              <h2 id="listing-title" class="listing-title" data-i18n="listing_default">Gợi ý dành cho sinh viên</h2>
+              <span id="listing-count" class="listing-count"></span>
+            </div>
+            <a id="clear-filter-btn" href="index.html" class="clear-filter-link" hidden data-i18n="listing_clear_filter">Bỏ bộ lọc</a>
+          </div>
+          <div class="sort-row" role="group" aria-label="Sort options">
+            <span class="sort-label" data-i18n="sort_label">Sắp xếp:</span>
+            <button type="button" class="sort-tab active" data-sort="newest" data-i18n="sort_newest">Mới nhất</button>
+            <button type="button" class="sort-tab" data-sort="bestseller" data-i18n="sort_bestseller">Bán chạy</button>
+            <button type="button" class="sort-tab" data-sort="rating" data-i18n="sort_rating">Đánh giá cao</button>
+            <button type="button" class="sort-tab" data-sort="price_asc" data-i18n="sort_price_asc">Giá thấp → cao</button>
+            <button type="button" class="sort-tab" data-sort="price_desc" data-i18n="sort_price_desc">Giá cao → thấp</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+        <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="vendor/sql-wasm.js" defer></script>
+  <script src="js/utils.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/db.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://haidpm235414.github.io/Web-UniPick/sitemap.xml
